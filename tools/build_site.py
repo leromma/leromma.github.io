@@ -106,6 +106,12 @@ GAMES = [
          ads=False, onetime=True, subs=False, consumables=False, rc=False, expo=False, tilt=False, notif=False, gc=False, kids=True,
          stored_en="zoo progress (the zoo and unlocked animals), settings, and a record of the Full Zoo purchase (store transaction identifiers and a checksum)",
          stored_uk="прогрес зоопарку (відкриті тварини), налаштування і запис покупки «Повний зоопарк» (ідентифікатори транзакцій магазину та контрольну суму)"),
+    dict(folder="huddle-slide", name="Huddle Slide",
+         en="A cosy sliding puzzle: slide penguins across the ice until they huddle together.",
+         uk="Затишна головоломка на ковзання: ковзайте пінгвінами по кризі, доки вони не зберуться докупи.",
+         ads=True, onetime=True, subs=False, consumables=False, rc=False, expo=False, tilt=False, notif=False, gc=False, kids=False,
+         stored_en="level stars, daily results, achievements and their counters, the hat you wear, settings, ad counters, and your purchase state (whether ads were removed)",
+         stored_uk="зірки за рівні, щоденні результати, досягнення та їхні лічильники, обрану шапку, налаштування, лічильники реклами і стан покупки (чи прибрано рекламу)"),
 ]
 
 # Only long-odds has a remote-settings address in code; it is off (null) in this version.
