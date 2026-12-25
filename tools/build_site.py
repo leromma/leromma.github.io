@@ -112,6 +112,12 @@ GAMES = [
          ads=True, onetime=True, subs=False, consumables=False, rc=False, expo=False, tilt=False, notif=False, gc=False, kids=False,
          stored_en="level stars, daily results, achievements and their counters, the hat you wear, settings, ad counters, and your purchase state (whether ads were removed)",
          stored_uk="зірки за рівні, щоденні результати, досягнення та їхні лічильники, обрану шапку, налаштування, лічильники реклами і стан покупки (чи прибрано рекламу)"),
+    dict(folder="both-halves", name="Both Halves",
+         en="A detective game for two on a call: each phone holds half of the evidence.",
+         uk="Детектив для двох на дзвінку: кожен телефон має половину доказів.",
+         ads=False, onetime=True, subs=False, consumables=False, rc=False, expo=False, tilt=False, notif=False, gc=False, kids=False,
+         stored_en="progress in the current case, settings (language, sound, vibration, reduced motion) and your purchase state (whether the pack of three cases, com.leromma.bothhalves.pack1, was bought)",
+         stored_uk="прогрес поточної справи, налаштування (мова, звук, вібрація, менше руху) і стан покупки (чи куплено набір із трьох справ, com.leromma.bothhalves.pack1)"),
 ]
 
 # Only long-odds has a remote-settings address in code; it is off (null) in this version.
